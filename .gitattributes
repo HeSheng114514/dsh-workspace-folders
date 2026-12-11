@@ -1,0 +1,7 @@
+# Normalize line endings: the sources are LF everywhere.
+* text=auto eol=lf
+
+# Keep the license and generated assets byte-stable.
+LICENSE text eol=lf
+*.svg text eol=lf
+*.zip binary

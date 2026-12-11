@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace folders",
+    "description": "A virtual folder layer over the workspace list: create folders, put workspaces into them, and filter by folder. Grouping lives in one plugin-owned JSON document, so no workspace directory, session or file is moved, renamed or deleted, and deleting a folder only removes that grouping. Open it from the folder icon in the sidebar's panel list; each workspace row carries a \"Put in\" control for assignment.",
+    "detail": "docs/DETAIL.md"
+  }
+}

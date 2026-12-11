@@ -1,0 +1,4 @@
+# workspace-folders: one row. The Client half arrives through `dsh.client`.
+- insert:
+    - id: workspace-folders
+      name: 'dsh-workspace-folders'

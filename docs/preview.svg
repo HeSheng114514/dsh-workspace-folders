@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="The workspace folders page: folder chips above one row per workspace with assignment buttons">
+  <rect width="640" height="300" fill="#10141c"/>
+  <rect x="32" y="28" width="576" height="244" rx="12" fill="#161b26" stroke="#2a3346"/>
+  <rect x="56" y="52" width="112" height="8" rx="4" fill="#5c6b85"/>
+  <rect x="56" y="70" width="196" height="12" rx="6" fill="#e6ebf5"/>
+  <rect x="268" y="72" width="74" height="8" rx="4" fill="#3d4a61"/>
+  <rect x="56" y="94" width="300" height="7" rx="3.5" fill="#39445a"/>
+  <g fill="#1d2534" stroke="#2f3a50">
+    <rect x="56" y="116" width="66" height="22" rx="11"/>
+    <rect x="130" y="116" width="72" height="22" rx="11"/>
+    <rect x="210" y="116" width="86" height="22" rx="11" stroke="#4b7fd0"/>
+    <rect x="304" y="116" width="64" height="22" rx="11"/>
+  </g>
+  <rect x="210" y="116" width="86" height="22" rx="11" fill="#1f3a63"/>
+  <g fill="#93a3bd">
+    <rect x="68" y="124" width="42" height="6" rx="3"/>
+    <rect x="142" y="124" width="48" height="6" rx="3"/>
+    <rect x="222" y="124" width="62" height="6" rx="3"/>
+    <rect x="316" y="124" width="40" height="6" rx="3"/>
+  </g>
+  <g>
+    <rect x="56" y="156" width="528" height="40" rx="9" fill="#1a2130" stroke="#2b3548"/>
+    <rect x="72" y="166" width="132" height="8" rx="4" fill="#dfe6f2"/>
+    <rect x="72" y="180" width="216" height="6" rx="3" fill="#495672"/>
+    <g fill="#1d2534" stroke="#2f3a50">
+      <rect x="380" y="167" width="52" height="18" rx="9"/>
+      <rect x="438" y="167" width="52" height="18" rx="9"/>
+      <rect x="496" y="167" width="52" height="18" rx="9"/>
+    </g>
+    <rect x="438" y="167" width="52" height="18" rx="9" fill="#1f3a63"/>
+    <g fill="#8b9bb5">
+      <rect x="390" y="173" width="32" height="6" rx="3"/>
+      <rect x="448" y="173" width="32" height="6" rx="3"/>
+      <rect x="506" y="173" width="32" height="6" rx="3"/>
+    </g>
+  </g>
+  <g>
+    <rect x="56" y="204" width="528" height="40" rx="9" fill="#1a2130" stroke="#2b3548"/>
+    <rect x="72" y="214" width="108" height="8" rx="4" fill="#dfe6f2"/>
+    <rect x="72" y="228" width="188" height="6" rx="3" fill="#495672"/>
+    <g fill="#1d2534" stroke="#2f3a50">
+      <rect x="380" y="215" width="52" height="18" rx="9"/>
+      <rect x="438" y="215" width="52" height="18" rx="9"/>
+      <rect x="496" y="215" width="52" height="18" rx="9"/>
+    </g>
+    <rect x="496" y="215" width="52" height="18" rx="9" fill="#1f3a63"/>
+    <g fill="#8b9bb5">
+      <rect x="390" y="221" width="32" height="6" rx="3"/>
+      <rect x="448" y="221" width="32" height="6" rx="3"/>
+      <rect x="506" y="221" width="32" height="6" rx="3"/>
+    </g>
+  </g>
+  <rect x="460" y="52" width="124" height="24" rx="8" fill="#4b7fd0"/>
+  <rect x="478" y="60" width="88" height="8" rx="4" fill="#eaf1ff"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Workspace folders">
+  <defs>
+    <linearGradient id="wf-back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f7ad6"/>
+      <stop offset="1" stop-color="#255ea8"/>
+    </linearGradient>
+    <linearGradient id="wf-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fc0ff"/>
+      <stop offset="1" stop-color="#4f92e8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#wf-back)"/>
+  <path d="M13 23.5a3.5 3.5 0 0 1 3.5-3.5h8.2a3.5 3.5 0 0 1 2.6 1.2l2.2 2.5h14.5a3.5 3.5 0 0 1 3.5 3.5v3.3H13z" fill="#ffffff" opacity="0.34"/>
+  <path d="M13 28.7a3.5 3.5 0 0 1 3.5-3.5h31a3.5 3.5 0 0 1 3.5 3.5v14.3a3.5 3.5 0 0 1-3.5 3.5h-31A3.5 3.5 0 0 1 13 43z" fill="url(#wf-front)"/>
+  <rect x="18.5" y="33.4" width="27" height="2.6" rx="1.3" fill="#ffffff" opacity="0.88"/>
+  <rect x="18.5" y="38.6" width="18" height="2.6" rx="1.3" fill="#ffffff" opacity="0.66"/>
+</svg>
